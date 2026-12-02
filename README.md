@@ -16,6 +16,7 @@
 - ⚙️ I build platform tooling: Go services, Kubernetes automation and AI-assisted developer workflows
 - 💬 Ask me about **Kubernetes, AWS, observability and LLM integrations**
 - 🎨 I also design and shoot photos
+- 📝 Portfolio at [samyak.wiki](https://samyak.wiki), writing at [samyak.wiki/blog](https://samyak.wiki/blog)
 
 ## 🚧 Currently building
 
@@ -111,6 +112,8 @@ Multi-cloud job orchestration, plus MCP servers that connect AI assistants to in
 ## 🌐 Connect
 
 <p align="center">
+  <a href="https://samyak.wiki"><img src="https://img.shields.io/badge/Portfolio-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://samyak.wiki/blog"><img src="https://img.shields.io/badge/Blog-475569?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"></a>
   <a href="https://linkedin.com/in/samyyaakk"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://x.com/samyyaakk"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://www.behance.net/samyyaakk"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
